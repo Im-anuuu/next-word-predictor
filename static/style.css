@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+form {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+input[type="text"] {
+    flex: 1;
+    padding: 8px;
+}
+button {
+    padding: 8px 16px;
+    cursor: pointer;
+}
+.result {
+    color: green;
+    font-weight: bold;
+    font-size: 18px;
+}
+.error {
+    color: red;
+}
